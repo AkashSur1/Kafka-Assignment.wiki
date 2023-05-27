@@ -1,4 +1,4 @@
-# download restaurent data from below mentioned link
+# Kafka Project 1
 
 Download Data Link -> https://github.com/shashank-mishra219/Confluent-Kafka-Setup/blob/main/restaurant_orders.csv
 
